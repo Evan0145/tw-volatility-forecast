@@ -1,0 +1,8 @@
+# 筆記本沒有印出套件版本，所以不寫版本號；執行環境為 Python 3.14.10
+numpy
+pandas
+scikit-learn
+lightgbm
+matplotlib
+ipython
+jupyter
